@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dentinogenesis Imperfecta (DI) — Educational Resource</title>
+  <meta name="description" content="A clear, patient-friendly guide to Dentinogenesis Imperfecta (DI): signs, genetics, diagnosis, treatment, and daily care tips—with reputable references." />
+  <meta property="og:title" content="Dentinogenesis Imperfecta (DI) — Educational Resource" />
+  <meta property="og:description" content="Understand Dentinogenesis Imperfecta: what it is, how it’s inherited, and how it’s managed—written in plain language and backed by trusted sources." />
+  <meta name="theme-color" content="#0E3A8A" />
+  <style>
+    /* ---------- CSS RESET (lightweight) ---------- */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; line-height: 1.6; color: #0b1324; background: #fbfdff; }
+    img { max-width: 100%; display: block; }
+    a { color: #0E3A8A; text-decoration: none; }
+    a:hover, a:focus { text-decoration: underline; }
+    :root {
+      --bg: #fbfdff;
+      --ink: #0b1324;
+      --muted: #5a6a85;
+      --primary: #0E3A8A;   /* deep blue */
+      --primary-600: #0C3276;
+      --primary-300: #3B82F6;
+      --accent: #1E90FF;
+      --surface: #ffffff;
+      --surface-2: #f3f7fc;
+      --ring: rgba(14,58,138,.22);
+      --ok: #0e9f6e;
+      --warn: #c27803;
+      --bad: #be123c;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(5,30,70,.07), 0 2px 8px rgba(5,30,70,.04);
+    }
+    /* ---------- Layout ---------- */
+    .skip { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+    .skip:focus { position: static; width: auto; height: auto; padding: .5rem .75rem; background: #fff; border: 2px solid var(--primary); border-radius: 8px; margin: .5rem; }
+    header.navbar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,.86); backdrop-filter: saturate(140%) blur(6px);
+      border-bottom: 1px solid #e6eef8;
+    }
+    .nav-inner { max-width: 1100px; margin: 0 auto; padding: .75rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--primary); letter-spacing:.2px; }
+    .brand .logo { width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg, var(--primary), var(--accent)); box-shadow: inset 0 0 0 2px rgba(255,255,255,.4); }
+    nav ul { list-style: none; display: flex; gap: 1rem; padding: 0; margin: 0; }
+    nav a { display: inline-block; padding: .4rem .6rem; border-radius: 10px; }
+    nav a:hover { background: var(--surface-2); }
+    .menu-btn { display: none; border: 1px solid #d6e1f2; border-radius: 10px; background: var(--surface); padding: .4rem .6rem; }
+    /* ---------- Hero ---------- */
+    .hero {
+      background: radial-gradient(1200px 500px at 70% -50%, rgba(14,58,138,.20), transparent), linear-gradient(180deg, #f1f6ff, #fbfdff 300px);
+      border-bottom: 1px solid #e6eef8;
+    }
+    .hero-inner { max-width: 1100px; margin: 0 auto; padding: 3.5rem 1rem 2.5rem; display: grid; grid-template-columns: 1.1fr .9fr; gap: 2rem; align-items: center; }
+    .hero h1 { margin: 0 0 .7rem; font-size: clamp(1.9rem, 3.2vw, 2.8rem); line-height: 1.15; color: var(--primary-600); }
+    .hero p.lede { color: #2a3955; font-size: clamp(1rem, 2.1vw, 1.2rem); }
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid #e7eef8;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1rem;
+    }
+    .hero-card h2 { font-size: 1.1rem; margin: 0 0 .6rem; color: var(--primary); }
+    .quick { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .6rem; }
+    .chip {
+      background: var(--surface-2);
+      border: 1px solid #e6eef8;
+      border-radius: 14px; padding: .5rem .65rem; font-size: .92rem; color: #22304e;
+    }
+    /* ---------- Sections ---------- */
+    section { scroll-margin-top: 80px; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 2rem 1rem; }
+    .section-title { font-size: clamp(1.4rem, 2.3vw, 1.8rem); margin: 0 0 .8rem; color: var(--primary-600); }
+    .muted { color: var(--muted); }
+    .card {
+      background: var(--surface); border:1px solid #e7eef8; border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.25rem;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
+    .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; color: var(--muted); margin-bottom: .35rem; }
+    .list-check { padding-left: 1.25rem; }
+    .list-check li { margin:.35rem 0; }
+    .callout { border-left: 4px solid var(--accent); background: #f5faff; padding: .9rem 1rem; border-radius: 10px; }
+    .badge { display:inline-block; padding: .2rem .5rem; border:1px solid #d6e1f2; border-radius: 999px; font-size: .78rem; color: #2a3955; background: #f8fbff; }
+    .table { width:100%; border-collapse: collapse; }
+    .table th, .table td { border:1px solid #e7eef8; padding:.6rem .55rem; text-align:left; vertical-align: top; }
+    .table th { background: #f7f9fe; font-weight: 600; }
+    /* ---------- FAQ ---------- */
+    details { border:1px solid #e7eef8; border-radius: 12px; padding: .8rem 1rem; background: #fff; box-shadow: var(--shadow); }
+    details + details { margin-top: .75rem; }
+    summary { cursor: pointer; font-weight: 600; color: #14284f; outline: none; }
+    summary::marker { color: var(--primary); }
+    /* ---------- Footer ---------- */
+    footer { background: #0b1324; color: #c7d2e9; border-top: 1px solid #0f1a34; }
+    footer .wrap { padding-top: 2.2rem; padding-bottom: 2.2rem; }
+    footer a { color: #d6e6ff; }
+    .foot-grid { display:grid; grid-template-columns: 1.2fr .8fr; gap: 2rem; }
+    .copyright { border-top: 1px solid #152449; padding: .8rem 0; font-size: .9rem; color: #9fb2db; }
+    /* ---------- Utilities ---------- */
+    .sr { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    .cta { display:inline-block; padding:.6rem .9rem; border-radius: 12px; background: var(--primary); color:#fff; border: 1px solid #0b2e6c; box-shadow: 0 6px 20px rgba(14,58,138,.18); }
+    .cta:hover { background: var(--primary-600); text-decoration: none; }
+    .pill { display:inline-block; padding:.2rem .55rem; border-radius:999px; background:#eef4ff; border:1px solid #dce8ff; color:#1d2b4b; font-size:.8rem; }
+    .mb0 { margin-bottom:0; }
+    .mt0 { margin-top:0; }
+    .mb1 { margin-bottom:.6rem; }
+    .mb2 { margin-bottom:1rem; }
+    .mb3 { margin-bottom:1.4rem; }
+    .mb4 { margin-bottom:2rem; }
+    .center { text-align:center; }
+    /* ---------- Responsive ---------- */
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; padding-top: 2.2rem; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+      nav ul { display: none; }
+      .menu-btn { display: inline-flex; align-items:center; gap:.4rem; }
+      .foot-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script>
+    // Mobile menu toggle (no frameworks)
+    function toggleMenu() {
+      const navList = document.getElementById('nav-list');
+      if (!navList) return;
+      const isOpen = navList.style.display === 'flex';
+      navList.style.display = isOpen ? 'none' : 'flex';
+      navList.style.flexDirection = 'column';
+      navList.style.gap = '.4rem';
+      navList.style.paddingTop = '.5rem';
+    }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Dentinogenesis Imperfecta (DI) — Educational Resource",
+    "about": {
+      "@type": "MedicalCondition",
+      "name": "Dentinogenesis imperfecta",
+      "alternateName": "DGI",
+      "isPartOf": "DSPP-related dentin defects",
+      "associatedAnatomy": { "@type": "AnatomicalStructure", "name": "Teeth" }
+    },
+    "audience": { "@type": "MedicalAudience", "audienceType": ["Patients","Caregivers","Students"] },
+    "publisher": { "@type": "Organization", "name": "Community Resource" }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="navbar" role="banner" aria-label="Site">
+    <div class="nav-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <span>DI Education</span>
+      </div>
+      <button class="menu-btn" aria-controls="nav-list" aria-expanded="false" onclick="toggleMenu()">
+        ☰ Menu
+      </button>
+      <nav aria-label="Primary">
+        <ul id="nav-list">
+          <li><a href="#what">What is DI?</a></li>
+          <li><a href="#signs">Signs</a></li>
+          <li><a href="#genetics">Genetics</a></li>
+          <li><a href="#diagnosis">Diagnosis</a></li>
+          <li><a href="#treatment">Treatment</a></li>
+          <li><a href="#living">Living with DI</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#references">References</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>Dentinogenesis Imperfecta (DI)</h1>
+        <p class="lede mb3">
+          A patient‑friendly guide to a rare genetic condition that affects dentin (the layer under your enamel),
+          leading to tooth discoloration and fragility. This page explains signs, inheritance, diagnosis,
+          and treatment—written in plain language and grounded in reputable sources.
+        </p>
+        <div class="quick mb3">
+          <span class="chip">Genetic • Often autosomal dominant</span>
+          <span class="chip">Affects baby & adult teeth</span>
+          <span class="chip">Discoloration (blue‑gray / yellow‑brown)</span>
+          <span class="chip">Teeth prone to wear & breakage</span>
+        </div>
+        <a class="cta" href="#what">Start learning</a>
+      </div>
+
+      <aside class="hero-card" aria-labelledby="stats-title">
+        <h2 id="stats-title">At a glance</h2>
+        <ul class="list-check">
+          <li><strong>What it is:</strong> A disorder of tooth development affecting dentin.</li>
+          <li><strong>How common:</strong> Estimated ~1 in 6,000–8,000 births (varies by study).</li>
+          <li><strong>Who it affects:</strong> All genders and backgrounds; often runs in families.</li>
+          <li><strong>Care team:</strong> Pediatric dentist / general dentist, prosthodontist, endodontist; sometimes a genetic counselor.</li>
+        </ul>
+        <p class="muted mb0"><span class="badge">Note</span> Information here is for education only and not a substitute for professional diagnosis or treatment.</p>
+      </aside>
+    </div>
+  </section>
+
+  <main id="main">
+    <section id="what" class="wrap">
+      <h2 class="section-title">What is Dentinogenesis Imperfecta?</h2>
+      <div class="grid-2">
+        <div class="card">
+          <p>
+            Dentinogenesis imperfecta (DI) is a hereditary condition that alters how <em>dentin</em> (the hard layer beneath enamel) forms.
+            Teeth may appear blue‑gray or yellow‑brown and look somewhat translucent. Because the dentin is abnormal,
+            teeth are typically weaker than usual and can wear down, chip, or break more easily. Both the primary (baby) teeth
+            and the permanent teeth can be affected.
+          </p>
+          <p class="muted">
+            Why this matters: even if the enamel is present, the underlying dentin and the junction between enamel and dentin
+            do not function normally, so teeth need extra protection and early care.
+          </p>
+        </div>
+        <div class="card">
+          <div class="kicker">Typical Radiographic Features</div>
+          <ul class="list-check">
+            <li>Bulbous crowns with a narrow “pinched” neck (cervical constriction)</li>
+            <li>Short or slender roots</li>
+            <li>Pulp chambers and root canals may be partially or fully obliterated</li>
+          </ul>
+          <p class="muted mb0">These findings help dentists distinguish DI from other causes of tooth discoloration.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="signs" class="wrap">
+      <h2 class="section-title">Common Signs & Symptoms</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="kicker">Appearance</div>
+          <ul class="list-check">
+            <li>Tooth color: blue‑gray or yellow‑brown; opalescent/translucent</li>
+            <li>Enamel may chip away due to poor support from underlying dentin</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="kicker">Function</div>
+          <ul class="list-check">
+            <li>Teeth may wear rapidly</li>
+            <li>Higher risk of chips and fractures</li>
+            <li>Sensitivity can occur</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="kicker">Who is affected?</div>
+          <ul class="list-check">
+            <li>Often multiple family members across generations</li>
+            <li>Baby and permanent teeth can both be involved</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="genetics" class="wrap">
+      <h2 class="section-title">Causes & Genetics</h2>
+      <div class="grid-2">
+        <div class="card">
+          <p class="mb1"><span class="pill">Autosomal dominant</span></p>
+          <p>
+            Most people with DI have a change (pathogenic variant) in the <strong>DSPP</strong> gene. This inheritance pattern means that a
+            person with DI has a 50% chance to pass the condition to each child. Some families have DI along with
+            osteogenesis imperfecta (OI), a bone fragility condition—this historical classification is often called <strong>Type I DI</strong>.
+            In contrast, changes in <strong>DSPP</strong> are typically linked to the classic “non‑syndromic” forms (historically called Types II & III).
+          </p>
+        </div>
+        <div class="card">
+          <div class="kicker">Terminology you may hear</div>
+          <table class="table">
+            <thead><tr><th>Term</th><th>What it means</th></tr></thead>
+            <tbody>
+              <tr><td>DI Type I</td><td>Occurs with osteogenesis imperfecta (often COL1A1/COL1A2 genes for OI); teeth show DI changes.</td></tr>
+              <tr><td>DI Type II / III</td><td>“Non‑syndromic” DI due to DSPP variants. Type III can include very thin dentin (“shell teeth”).</td></tr>
+              <tr><td>Dentin Dysplasia Type II</td><td>Another DSPP‑related dentin disorder with overlapping features.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="muted wrap mb0">A genetic counselor can help families understand inheritance, testing options, and risks to relatives.</p>
+    </section>
+
+    <section id="diagnosis" class="wrap">
+      <h2 class="section-title">How DI is Diagnosed</h2>
+      <div class="grid-2">
+        <div class="card">
+          <div class="kicker">Clinical exam</div>
+          <ul class="list-check">
+            <li>History (including family history)</li>
+            <li>Tooth color and translucency</li>
+            <li>Wear, chips, fractures, and sensitivity</li>
+          </ul>
+          <div class="kicker">Imaging</div>
+          <ul class="list-check">
+            <li>Characteristic X‑ray findings (bulbous crowns, cervical constriction, short roots)</li>
+            <li>Reduced or obliterated pulp chambers/root canals</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="kicker">Additional tests (when needed)</div>
+          <ul class="list-check">
+            <li>Genetic testing (often looks at <strong>DSPP</strong>)</li>
+            <li>Evaluation for osteogenesis imperfecta if bone fragility is suspected</li>
+          </ul>
+          <p class="callout mb0"><strong>Tip:</strong> Early diagnosis helps protect teeth from rapid wear and can improve function and confidence.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="treatment" class="wrap">
+      <h2 class="section-title">Treatment & Dental Care</h2>
+      <div class="grid-2">
+        <div class="card">
+          <div class="kicker">Goals</div>
+          <ul class="list-check">
+            <li>Protect teeth from wear and fractures</li>
+            <li>Restore function for chewing and speech</li>
+            <li>Improve appearance and self‑esteem</li>
+            <li>Maintain oral health and comfort long‑term</li>
+          </ul>
+          <div class="kicker">Approaches by age</div>
+          <ul class="list-check">
+            <li><strong>Young children:</strong> early referral; protective full‑coverage restorations on primary molars (e.g., stainless steel or prefabricated crowns), fluoride, diet counseling.</li>
+            <li><strong>Older children/teens:</strong> adhesive restorations or crowns to preserve tooth structure; monitor pulp health as canals may be narrowed.</li>
+            <li><strong>Adults:</strong> full‑coverage crowns/veneers, bridges, or—when appropriate—implants (usually after jaw growth is complete).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="kicker">Care team & considerations</div>
+          <ul class="list-check">
+            <li>Pediatric dentist or general dentist familiar with hereditary dentin defects</li>
+            <li>Prosthodontist for comprehensive restorations</li>
+            <li>Endodontist when root canal therapy is needed (can be technically challenging due to obliterated canals)</li>
+            <li>In DI associated with OI: care with surgical forces; coordinate with physicians for overall bone health</li>
+          </ul>
+          <p class="callout mb0"><strong>Important:</strong> Treatment plans are highly individualized. Work with your dentist to balance protection, appearance, cost, and durability.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="living" class="wrap">
+      <h2 class="section-title">Living with DI: Practical Tips</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="kicker">Daily care</div>
+          <ul class="list-check">
+            <li>Use fluoride toothpaste twice daily and a soft brush</li>
+            <li>Limit sugary/acidic snacks and drinks</li>
+            <li>Ask about fluoride varnish or sealants as appropriate</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="kicker">Protecting teeth</div>
+          <ul class="list-check">
+            <li>Night guard if grinding/clenching is present</li>
+            <li>Sports mouthguard for contact sports</li>
+            <li>Address chips or wear early to prevent larger fractures</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="kicker">Support</div>
+          <ul class="list-check">
+            <li>Consider genetic counseling for family planning</li>
+            <li>Ask your dentist for local specialists and support groups</li>
+            <li>Share your story—patient experiences help others</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted">This site is informational and does not replace advice from your dental professional.</p>
+    </section>
+
+    <section id="faq" class="wrap">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <details>
+        <summary>Is DI the same as amelogenesis imperfecta (AI)?</summary>
+        <p>No. DI affects <em>dentin</em>, the layer under enamel. AI primarily affects <em>enamel</em> formation. Because DI dentin is abnormal,
+        enamel may chip away even if it initially forms, which can make teeth look similar without being the same condition.</p>
+      </details>
+      <details>
+        <summary>Can DI affect baby and adult teeth?</summary>
+        <p>Yes. Both primary and permanent teeth can be affected, though severity varies among individuals and even among teeth in the same person.</p>
+      </details>
+      <details>
+        <summary>How is DI inherited?</summary>
+        <p>Most non‑syndromic cases are autosomal dominant due to <strong>DSPP</strong> variants—each child of an affected parent has a 50% chance to inherit the condition. Some people have DI with osteogenesis imperfecta (historically “Type I”).</p>
+      </details>
+      <details>
+        <summary>What are the long‑term prospects?</summary>
+        <p>With early diagnosis, protective restorations, and regular care, many people maintain comfortable, functional, and esthetic smiles. Complex cases benefit from a coordinated team approach.</p>
+      </details>
+    </section>
+
+    <section id="references" class="wrap">
+      <h2 class="section-title">References & Trusted Resources</h2>
+      <div class="grid-2">
+        <div class="card">
+          <ol>
+            <li>
+              National Institutes of Health (NIH) Genetic and Rare Diseases (GARD): <a href="https://rarediseases.info.nih.gov/diseases/6258/dentinogenesis-imperfecta" target="_blank" rel="noopener">Dentinogenesis imperfecta</a>.
+            </li>
+            <li>
+              MedlinePlus Genetics: <a href="https://medlineplus.gov/genetics/condition/dentinogenesis-imperfecta/" target="_blank" rel="noopener">Dentinogenesis imperfecta</a> and <a href="https://medlineplus.gov/genetics/gene/dspp/" target="_blank" rel="noopener">DSPP gene</a>.
+            </li>
+            <li>
+              Orphanet: <a href="https://www.orpha.net/en/disease/detail/49042" target="_blank" rel="noopener">Dentinogenesis imperfecta (Type 2 overview)</a>.
+            </li>
+            <li>
+              American Academy of Pediatric Dentistry (AAPD): Guideline on dental management of heritable dental developmental anomalies (archival PDF) and current Reference Manual (see AAPD site).
+            </li>
+            <li>
+              Cleveland Clinic Health Library: <a href="https://my.clevelandclinic.org/health/diseases/dentinogenesis-imperfecta" target="_blank" rel="noopener">Dentinogenesis imperfecta—types, symptoms, treatment</a>.
+            </li>
+            <li>
+              2024 review (open‑access PDF): <em>The genetics of non‑syndromic dentinogenesis imperfecta</em> (Springer). Prevalence estimates ~1:6,000–8,000 cited from classic literature.
+            </li>
+          </ol>
+          <p class="muted mb0">These links are provided for learning only and may lead to third‑party sites.</p>
+        </div>
+        <div class="card">
+          <div class="kicker">Citation notes</div>
+          <p>
+            Core facts (definition, inheritance, common signs, both dentitions affected) are drawn from NIH GARD and MedlinePlus Genetics. Radiographic features
+            such as bulbous crowns with cervical constriction, short roots, and pulp obliteration are summarized from Orphanet and dental literature.
+            Management concepts (early protection, crowns, team care; special considerations with osteogenesis imperfecta) are summarized from AAPD publications and reviews.
+          </p>
+          <p class="mb0">Always consult a dental professional for individualized diagnosis and treatment.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <h3 class="mt0" style="color:#e6eeff;">About this site</h3>
+          <p>
+            This independent, educational resource aims to make high‑quality information about Dentinogenesis Imperfecta accessible to patients and families.
+            Content is summarized from trusted clinical sources and kept readable without medical jargon whenever possible.
+          </p>
+          <p class="mb0"><span class="badge" aria-hidden="true">Disclaimer</span> This information is not medical advice.</p>
+        </div>
+        <div>
+          <h3 class="mt0" style="color:#e6eeff;">Share & contribute</h3>
+          <p>Have suggestions or resources to add? Open an issue or pull request in this website’s repository.</p>
+          <p class="mb0"><a href="#references">See references</a> • <a href="#what">Back to top</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="wrap copyright">&copy; <span id="year"></span> DI Education. All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
